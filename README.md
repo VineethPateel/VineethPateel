@@ -8,7 +8,7 @@ Computer Science student at Georgia Tech (B.S., May 2028). I build AI/ML systems
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**PokeJackets**](https://github.com/VineethPateel/PokeJackets) | Team-built full-stack movie browsing site that uses Google's Gemini to generate custom AI Pokémon cards | Django REST, React, SQLite, Gemini API |
+| [**PokeJackets**](https://github.com/VineethPateel/PokeJackets) | Team-built Pokémon card marketplace with a daily shop, trading, and Gemini-generated cards. I built the friends and trading system | Django REST, React, SQLite, Gemini API |
 | [**Two Voices**](https://github.com/VineethPateel/Two-Voices) | Harmony Square-style site that lets you compare AI and licensed-therapist responses | React |
 
 ## Research: Lightning at the Edge of Space
