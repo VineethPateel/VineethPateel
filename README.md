@@ -1,16 +1,27 @@
-## Hi there 👋
+# Vineeth Pateel
 
-<!--
-**VineethPateel/VineethPateel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Georgia Tech (B.S., May 2028). I build AI/ML systems, backend services, and the occasional piece of embedded software.
 
-Here are some ideas to get you started:
+[LinkedIn](https://www.linkedin.com/in/vineeth-pateel/) · [Email](mailto:vineethpateel@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**PokeJackets**](https://github.com/VineethPateel/PokeJackets) | Team-built full-stack movie browsing site that uses Google's Gemini to generate custom AI Pokémon cards | Django REST, React, SQLite, Gemini API |
+| [**Two Voices**](https://github.com/VineethPateel/Two-Voices) | Harmony Square-style site that lets you compare AI and licensed-therapist responses | React |
+
+## Research: Lightning at the Edge of Space
+
+I'm an undergraduate researcher on Georgia Tech's Vertically Integrated Projects team (VIP-LES) that flies high-altitude balloons to study radiation from lightning, and I was Software Lead from Dec 2025 to May 2026. The team's code lives in shared repos; these are the parts I worked on:
+
+- [**Ground station**](https://github.com/VIP-LES/leos-S26-ground-station/tree/leos-F26-ground-station) (Python, C, Raspberry Pi): the LoRa radio receive and acknowledgment code, balloon cutdown command tools, protobuf data decoding and logging, a front-panel status display, and a systemd service. About 27 of the branch's commits are mine, alongside one teammate with a similar number.
+- [**module-radio**](https://github.com/VIP-LES/module-radio/tree/f26) (C): firmware for the radio module on the balloon, including radio protocol code, the CAN/Cyphal bridge, and rate testing. I co-developed it with a teammate.
+- [**leos-sdk**](https://github.com/VIP-LES/leos-sdk): updates to the SX126x LoRa radio port for Linux and the Cyphal node.
+- [**leos-S26-flight-computer**](https://github.com/VIP-LES/leos-S26-flight-computer): data logging and startup scripts.
+
+## Skills
+
+**Languages:** Python, Java, C, JavaScript, SQL, HTML/CSS
+**AI/ML:** scikit-learn, pandas, LLMs, RAG
+**Web & Tools:** React, Django, FastAPI, Git, Linux, Azure, Grafana
