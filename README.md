@@ -9,8 +9,6 @@ Computer Science student at Georgia Tech (B.S., May 2028). I build AI/ML systems
 | Project | What it is | Stack |
 |---|---|---|
 | [**JustPlay**](https://github.com/VineethPateel/JustPlay) | Turns a phone recording of piano into sheet music. Onsets & Frames-style CNN-GRU transcriber (0.959 note F1 on 50 held-out MAESTRO test pieces), fine-tuned on simulated phone audio, with a beat tracker and notation engine that writes MusicXML | PyTorch, NumPy, mir_eval, music21 |
-| [**PokeJackets**](https://github.com/VineethPateel/PokeJackets) | Team-built Pokémon card marketplace with a daily shop, trading, and Gemini-generated cards. I built the friends and trading system | Django REST, React, SQLite, Gemini API |
-| [**Two Voices**](https://github.com/VineethPateel/Two-Voices) | Harmony Square-style site that lets you compare AI and licensed-therapist responses | React |
 
 ## Research: Lightning at the Edge of Space
 
