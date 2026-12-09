@@ -8,8 +8,8 @@ Computer Science student at Georgia Tech (B.S., May 2028). I build AI/ML systems
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**JustPlay**](https://github.com/VineethPateel/JustPlay) | Turns a phone recording of piano into sheet music. Onsets & Frames-style CNN-GRU transcriber (0.959 note F1 on 50 held-out MAESTRO test pieces), fine-tuned on simulated phone audio, with a beat tracker and notation engine that writes MusicXML | PyTorch, NumPy, mir_eval, music21 |
-| [**TCG Market Agent**](https://github.com/VineethPateel/TCGplayer) | Multi-agent system that answers Magic and Pokémon card price questions from stored price data. A LangGraph supervisor routes through ingestion, analysis and verification agents, using a custom MCP server over Postgres price snapshots. On 34 evaluation cases the verification step cut ungrounded answers from 7 to 0, at the cost of more refusals | Python, LangGraph, MCP, Postgres, FastAPI, Docker, Pydantic |
+| [**JustPlay**](https://github.com/VineethPateel/JustPlay) | Turns a phone recording of piano into sheet music. Onsets & Frames-style CNN-GRU transcriber (0.959 note F1 on 50 held-out MAESTRO test pieces), fine-tuned on simulated phone audio, with a beat tracker and notation engine that writes MusicXML. | PyTorch, NumPy, mir_eval, music21 |
+| [**TCG Market Agent**](https://github.com/VineethPateel/TCGplayer) | Multi-agent system that answers Magic and Pokémon card price questions from stored price data. A LangGraph supervisor routes through ingestion, analysis and verification agents, using a custom MCP server over Postgres price snapshots. On 34 evaluation cases the verification step cut ungrounded answers from 7 to 0, at the cost of more refusals. | Python, LangGraph, MCP, Postgres, FastAPI, Docker, Pydantic |
 
 ## Research: Lightning at the Edge of Space
 
@@ -22,6 +22,6 @@ I'm an undergraduate researcher on Georgia Tech's Vertically Integrated Projects
 
 ## Skills
 
-**Languages:** Python, Java, C, JavaScript, SQL, HTML/CSS
-**AI/ML:** PyTorch, scikit-learn, pandas, LLMs, RAG, LangGraph, MCP
-**Web & Tools:** React, Django, FastAPI, PostgreSQL, Docker, Git, Linux, Azure, Grafana
+- **Languages:** Python, Java, C, JavaScript, SQL, HTML/CSS
+- **AI/ML:** PyTorch, scikit-learn, pandas, LLMs, RAG, LangGraph, MCP
+- **Web & Tools:** React, Django, FastAPI, PostgreSQL, Docker, Git, Linux, Azure, Grafana
